@@ -144,3 +144,9 @@ Note that `dialectPreference` governs the *daily* `spanish-practice` sessions on
 - **One profile, many writers.** Any new skill or agent should read and update `student-profile.toon` rather than inventing separate state, so progress stays coherent across activities.
 - **Stay in character, debrief separately.** Roleplay agents don't teach mid-scene; grammar explanation happens only in Coach Mode after the scenario ends.
 - **Text-only honesty.** No agent ever claims to have heard or judged spoken pronunciation — everything here is a text medium.
+
+---
+
+## Credits
+
+The initial `spanish-practice` skill docs (identity, principles, patterns, sharp edges, and validations) that this project was built on came from [davidgolding/agent-skills — spanish-practice](https://www.skills.sh/davidgolding/agent-skills/spanish-practice).
